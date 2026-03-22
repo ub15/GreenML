@@ -1,0 +1,9 @@
+{
+  "cpu_brand": "AMD Ryzen 9 8945HS w/ Radeon 780M Graphics",
+  "cpu_cores": 16,
+  "cpu_tdp_w": 54.0,
+  "ram_gb": 7.4,
+  "is_wsl": true,
+  "os": "Linux 6.6.87.2-microsoft-standard-WSL2",
+  "python": "3.12.3"
+}

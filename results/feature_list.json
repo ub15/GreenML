@@ -1,0 +1,17 @@
+[
+  "n_rows",
+  "log_n_rows",
+  "n_features",
+  "n_informative",
+  "n_estimators",
+  "log_ensemble_load",
+  "cpu_tdp_w",
+  "model_DecisionTree",
+  "model_KNN",
+  "model_LogisticRegression",
+  "model_MLP",
+  "model_NaiveBayes",
+  "model_RandomForest",
+  "model_SVM_RBF",
+  "model_XGBoost"
+]

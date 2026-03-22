@@ -1,0 +1,16 @@
+{
+  "total_experiments": 120,
+  "n_models": 8,
+  "n_sizes": 5,
+  "n_repeats": 3,
+  "most_expensive_model": "MLP",
+  "least_expensive_model": "NaiveBayes",
+  "energy_ratio_max_min": 228.8,
+  "mean_kwh_overall": 0.00017623,
+  "std_kwh_overall": 0.00056195,
+  "mean_accuracy_overall": 0.897,
+  "meta_predictor_best": "XGBoost",
+  "meta_predictor_r2": 0.6272,
+  "meta_predictor_mape": 3609.0,
+  "meta_predictor_mae_kwh": 0.00011302
+}
